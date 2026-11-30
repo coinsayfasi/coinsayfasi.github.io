@@ -2477,16 +2477,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/hatay-samandag/": "2026-11-26",
   "https://coinsayfasi.github.io/web-stories/routevia/mugla-fethiye/": "2026-11-27",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-trabzon/": "2026-11-28",
-  "https://coinsayfasi.github.io/web-stories/routevia/izmir-foca/": "2026-11-29"
+  "https://coinsayfasi.github.io/web-stories/routevia/izmir-foca/": "2026-11-29",
+  "https://coinsayfasi.github.io/web-stories/routevia/antalya-muratpasa/": "2026-11-30"
  },
  "history": [
-  {
-   "date": "2026-10-01",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-02",
    "mode": "yeni",
@@ -2895,6 +2889,13 @@
   },
   {
    "date": "2026-11-29",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-11-30",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
