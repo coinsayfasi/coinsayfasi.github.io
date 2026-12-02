@@ -2478,16 +2478,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/mugla-fethiye/": "2026-11-27",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-trabzon/": "2026-11-28",
   "https://coinsayfasi.github.io/web-stories/routevia/izmir-foca/": "2026-11-29",
-  "https://coinsayfasi.github.io/web-stories/routevia/antalya-muratpasa/": "2026-11-30"
+  "https://coinsayfasi.github.io/web-stories/routevia/antalya-muratpasa/": "2026-11-30",
+  "https://coinsayfasi.github.io/web-stories/routevia/canakkale-merkez/": "2026-12-02"
  },
  "history": [
-  {
-   "date": "2026-10-02",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-03",
    "mode": "yeni",
@@ -2896,6 +2890,13 @@
   },
   {
    "date": "2026-11-30",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-02",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
