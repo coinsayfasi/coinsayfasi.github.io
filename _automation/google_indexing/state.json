@@ -2485,16 +2485,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/antalya-kumluca/": "2026-12-05",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-adiyaman/": "2026-12-06",
   "https://coinsayfasi.github.io/web-stories/routevia/trabzon-duzkoy/": "2026-12-07",
-  "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-afyonkarahisar/": "2026-12-08"
+  "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-afyonkarahisar/": "2026-12-08",
+  "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-aksaray/": "2026-12-09"
  },
  "history": [
-  {
-   "date": "2026-10-09",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-10",
    "mode": "yeni",
@@ -2903,6 +2897,13 @@
   },
   {
    "date": "2026-12-08",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-09",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
