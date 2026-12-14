@@ -2490,16 +2490,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-bingol/": "2026-12-10",
   "https://coinsayfasi.github.io/web-stories/routevia/ordu-altinordu/": "2026-12-11",
   "https://coinsayfasi.github.io/web-stories/routevia/istanbul-sile/": "2026-12-12",
-  "https://coinsayfasi.github.io/web-stories/routevia/karabuk-eskipazar/": "2026-12-13"
+  "https://coinsayfasi.github.io/web-stories/routevia/karabuk-eskipazar/": "2026-12-13",
+  "https://coinsayfasi.github.io/web-stories/routevia/izmir-cesme/": "2026-12-14"
  },
  "history": [
-  {
-   "date": "2026-10-14",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-15",
    "mode": "yeni",
@@ -2908,6 +2902,13 @@
   },
   {
    "date": "2026-12-13",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-14",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
