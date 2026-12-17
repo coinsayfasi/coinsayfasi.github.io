@@ -2493,16 +2493,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/karabuk-eskipazar/": "2026-12-13",
   "https://coinsayfasi.github.io/web-stories/routevia/izmir-cesme/": "2026-12-14",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-manisa/": "2026-12-16",
-  "https://coinsayfasi.github.io/web-stories/routevia/mardin-artuklu/": "2026-12-16"
+  "https://coinsayfasi.github.io/web-stories/routevia/mardin-artuklu/": "2026-12-16",
+  "https://coinsayfasi.github.io/web-stories/routevia/kirikkale-merkez/": "2026-12-17"
  },
  "history": [
-  {
-   "date": "2026-10-17",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-18",
    "mode": "yeni",
@@ -2911,6 +2905,13 @@
   },
   {
    "date": "2026-12-16",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-17",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
