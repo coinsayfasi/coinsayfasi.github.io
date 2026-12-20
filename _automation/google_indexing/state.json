@@ -2496,16 +2496,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/mardin-artuklu/": "2026-12-16",
   "https://coinsayfasi.github.io/web-stories/routevia/kirikkale-merkez/": "2026-12-17",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-edirne/": "2026-12-18",
-  "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-konya/": "2026-12-19"
+  "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-konya/": "2026-12-19",
+  "https://coinsayfasi.github.io/web-stories/routevia/bartin-merkez/": "2026-12-20"
  },
  "history": [
-  {
-   "date": "2026-10-20",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-21",
    "mode": "yeni",
@@ -2914,6 +2908,13 @@
   },
   {
    "date": "2026-12-19",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-20",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
