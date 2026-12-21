@@ -2497,16 +2497,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/kirikkale-merkez/": "2026-12-17",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-edirne/": "2026-12-18",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-konya/": "2026-12-19",
-  "https://coinsayfasi.github.io/web-stories/routevia/bartin-merkez/": "2026-12-20"
+  "https://coinsayfasi.github.io/web-stories/routevia/bartin-merkez/": "2026-12-20",
+  "https://coinsayfasi.github.io/web-stories/routevia/istanbul-maltepe/": "2026-12-21"
  },
  "history": [
-  {
-   "date": "2026-10-21",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-22",
    "mode": "yeni",
@@ -2915,6 +2909,13 @@
   },
   {
    "date": "2026-12-20",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-21",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
