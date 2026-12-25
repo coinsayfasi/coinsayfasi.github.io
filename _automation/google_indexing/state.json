@@ -2501,16 +2501,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/istanbul-maltepe/": "2026-12-21",
   "https://coinsayfasi.github.io/web-stories/routevia/mugla-ortaca/": "2026-12-22",
   "https://coinsayfasi.github.io/web-stories/routevia/kirsehir-akcakent/": "2026-12-23",
-  "https://coinsayfasi.github.io/web-stories/routevia/konya-selcuklu/": "2026-12-24"
+  "https://coinsayfasi.github.io/web-stories/routevia/konya-selcuklu/": "2026-12-24",
+  "https://coinsayfasi.github.io/web-stories/routevia/kastamonu-merkez/": "2026-12-25"
  },
  "history": [
-  {
-   "date": "2026-10-25",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-10-26",
    "mode": "yeni",
@@ -2919,6 +2913,13 @@
   },
   {
    "date": "2026-12-24",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-25",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
