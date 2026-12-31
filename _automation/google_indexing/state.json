@@ -2507,16 +2507,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/mugla-mentese/": "2026-12-27",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-canakkale/": "2026-12-28",
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-elazig/": "2026-12-29",
-  "https://coinsayfasi.github.io/web-stories/routevia/istanbul-bakirkoy/": "2026-12-30"
+  "https://coinsayfasi.github.io/web-stories/routevia/istanbul-bakirkoy/": "2026-12-30",
+  "https://coinsayfasi.github.io/web-stories/routevia/izmir-odemis/": "2026-12-31"
  },
  "history": [
-  {
-   "date": "2026-10-31",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-11-01",
    "mode": "yeni",
@@ -2925,6 +2919,13 @@
   },
   {
    "date": "2026-12-30",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-31",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
