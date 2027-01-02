@@ -2509,16 +2509,10 @@
   "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-elazig/": "2026-12-29",
   "https://coinsayfasi.github.io/web-stories/routevia/istanbul-bakirkoy/": "2026-12-30",
   "https://coinsayfasi.github.io/web-stories/routevia/izmir-odemis/": "2026-12-31",
-  "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-sivas/": "2027-01-01"
+  "https://coinsayfasi.github.io/web-stories/routevia/gezilecek-yerler-sivas/": "2027-01-01",
+  "https://coinsayfasi.github.io/web-stories/routevia/canakkale-ayvacik/": "2027-01-02"
  },
  "history": [
-  {
-   "date": "2026-11-02",
-   "mode": "yeni",
-   "ok": 1,
-   "quota_hit": false,
-   "errors": 0
-  },
   {
    "date": "2026-11-03",
    "mode": "yeni",
@@ -2927,6 +2921,13 @@
   },
   {
    "date": "2027-01-01",
+   "mode": "yeni",
+   "ok": 1,
+   "quota_hit": false,
+   "errors": 0
+  },
+  {
+   "date": "2027-01-02",
    "mode": "yeni",
    "ok": 1,
    "quota_hit": false,
